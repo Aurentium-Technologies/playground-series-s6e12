@@ -1,0 +1,9 @@
+/.tmp/
+/.venv/
+__pycache__/
+*.py[cod]
+.env
+kaggle.json
+*.csv
+!/v2_gp_new.csv
+*.zip

@@ -1,0 +1,3 @@
+*.py text eol=lf
+*.md text eol=lf
+/v2_gp_new.csv -text
