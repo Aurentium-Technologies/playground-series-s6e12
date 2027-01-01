@@ -1,0 +1,4 @@
+# Only needed for Kaggle downloads. Offline verification uses the standard library.
+kaggle==2.2.5
+kagglesdk==0.1.40
+six==1.17.0

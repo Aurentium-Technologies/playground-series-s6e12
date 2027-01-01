@@ -41,7 +41,7 @@ With a [configured Kaggle account](https://www.kaggle.com/settings) that can acc
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install "kaggle==2.2.5"
+python -m pip install -r requirements.txt
 python reproduce.py --download
 ```
 
